@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "runtime_version": "1.0.16",
-  "tag": "steamaddon-runtime-v1.0.16",
+  "runtime_version": "1.0.17",
+  "tag": "steamaddon-runtime-v1.0.17",
   "asset": "ClawHUDRuntime.zip",
-  "source_commit": "c6195080eac193a7d7d11dac575b05c022ccb74f",
-  "sha256": "e9285fd2d8e71f38f79db9bcd5956e333e1dd4e7dd969f810e7315436075484c"
+  "source_commit": "eddf2b67a5b31c7c705aa4c98a73b7d6ccde8c4f",
+  "sha256": "606067220803e8f63e77b2b662ec1dee0d1a26f3c66966acb9e2120029e78995"
 }
