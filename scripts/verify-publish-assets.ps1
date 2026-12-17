@@ -102,7 +102,7 @@ foreach ($forbiddenPrerequisiteInstaller in @{
 
 $viiperPayload = Join-Path $PublishDirectory 'Dependencies\Viiper\libVIIPER.dll'
 # Must match the vendored VIIPER DLL recorded in viiper.lock.json and PROVENANCE.md.
-$expectedViiperSha256 = '4D144357BE0C5B18A7922073AAA6395C5D07D4D06D7254CD2DB00C4DB9C15B03'
+$expectedViiperSha256 = 'E037C26F05CB7067EDEC7DA8FD6E0FE07ECF4262A77A012295DDCF3DE032D8B0'
 if ((Get-FileHash -LiteralPath $viiperPayload -Algorithm SHA256).Hash -ne $expectedViiperSha256) {
     throw 'Published VIIPER payload SHA-256 does not match its recorded provenance.'
 }
