@@ -54,8 +54,8 @@ The following are the direct NuGet dependencies currently declared by `src/Steam
 ### VIIPER
 
 - Project: VIIPER
-- Canonical source: https://github.com/onehoon/VIIPER/tree/1b99127271e0ef07c8f0e7e637498f82b24143d8
-- Source baseline: pinned commit `1b99127271e0ef07c8f0e7e637498f82b24143d8`
+- Canonical source: https://github.com/onehoon/VIIPER/tree/6fe1182b079f89b91e464f3146d12ff4767d6823
+- Source baseline: pinned commit `6fe1182b079f89b91e464f3146d12ff4767d6823`
 - Lineage: https://github.com/Valkirie/VIIPER -> https://github.com/Alia5/VIIPER
 - Copyright: Peter Repukat (as identified by the upstream project)
 - License: GPL-3.0

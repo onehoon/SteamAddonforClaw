@@ -27,7 +27,7 @@ not describe the Edge device.
 The embedded VIIPER revision is:
 
 ```text
-onehoon/VIIPER@1b99127271e0ef07c8f0e7e637498f82b24143d8
+onehoon/VIIPER@6fe1182b079f89b91e464f3146d12ff4767d6823
 ```
 
 The Addon-side Deck and Edge sessions, mappers, publishers, and shared
