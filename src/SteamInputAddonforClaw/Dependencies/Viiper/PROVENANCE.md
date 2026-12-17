@@ -7,7 +7,7 @@ licenses built from:
 
 ```text
 Repository: onehoon/VIIPER
-Commit:     6fe1182b079f89b91e464f3146d12ff4767d6823
+Commit:     4020ca8a619c1543350d9279cd62274dea802199
 Branch:     main
 Entrypoint: just build-libVIIPER Release
 ```
@@ -35,7 +35,7 @@ the canonical `viiper-artifact.json` manifest for this commit):
 
 ```text
 Generated header SHA-256: 2e70012583747384c18f7229e270f5dfc092a79d0625e6f0bc999efe6e5dbde0
-DLL SHA-256:              e037c26f05cb7067edec7da8fd6e0fe07ecf4262a77a012295ddcf3de032d8b0
+DLL SHA-256:              9a592a6fd81a941b052b59a5547b01428163d900c741aa0d803725564f16b1d0
 ```
 
 CI verifies the committed hashes match this record and the vendored files.
