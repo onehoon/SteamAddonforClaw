@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "repository": "onehoon/VIIPER",
-  "commit": "6fe1182b079f89b91e464f3146d12ff4767d6823",
+  "commit": "4020ca8a619c1543350d9279cd62274dea802199",
   "build_entrypoint": "just build-libVIIPER Release",
   "platform": "windows",
   "architecture": "amd64",
   "dll": {
     "file": "libVIIPER.dll",
-    "sha256": "E037C26F05CB7067EDEC7DA8FD6E0FE07ECF4262A77A012295DDCF3DE032D8B0"
+    "sha256": "9A592A6FD81A941B052B59A5547B01428163D900C741AA0D803725564F16B1D0"
   },
   "header": {
     "file": "libVIIPER.h",
